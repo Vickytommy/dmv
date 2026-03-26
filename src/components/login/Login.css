@@ -1,0 +1,113 @@
+.login {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    height: 100%;
+}
+
+.login-desc {
+    background-color: #A07759;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+.login-desc img {
+}
+.login-desc h1 {
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    letter-spacing: 0;
+    margin-bottom: 178px;
+}
+.login-desc h2 {
+    color: #FFFFFF;
+    font-size: 20px;
+    margin-bottom: 34px;
+}
+.login-desc p {
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+.login-desc ul {
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+.login-desc ul li {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.login-form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+.login-form {
+    max-width: 500px;
+    border: 1px solid #4755691A;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+}
+.login-form h2 {
+    color: #1B2559;
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+.login-form p {
+    color: #1B2559;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 60px;
+}
+.login-form label {
+    display: block;
+    text-align: left;
+    color: #6D6D78;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+.login-form input {
+    width: stretch;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 16px;
+    margin-bottom: 15px;
+    border: 1px solid #172239;
+    border-radius: 15px;
+}
+.login-form a {
+    width: 100%;
+    color: #6D6D78;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 58px;
+    display: inline-flex;
+    text-align: right;
+    justify-content: flex-end;
+}
+.login-form button {
+    width: 100%;
+    border-radius: 15px;
+    background: #A07759;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 16px;
+    text-align: center;
+    border: none;
+    margin-bottom: 92px;
+}
+.login-form p.pg-bottom {
+    color: #8C8C8C;
+    margin: 0;
+}
